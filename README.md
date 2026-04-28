@@ -1,0 +1,2 @@
+# pertemuan-pertama
+belajar tik
